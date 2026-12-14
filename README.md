@@ -7,7 +7,7 @@ Interactive Power BI dashboard analyzing 5 years of Maven Cycles sales performan
 Public dataset from Maven Analytics (Maven Cycles). Includes order-level sales, profit, product categories, countries, and customer age groups.
 
 ## Dashboard Preview
-![Maven Cycles Dashboard](images/dashboard_overview.png)
+![Maven Cycles Dashboard](Maven%20Cycles%20Dashboard.jpg)
 
 ## Key Insights
 - Revenue and Profit are significantly below goal (-83.18% and -78.83%), while Profit Margin is outperforming goal (+25.84%).
